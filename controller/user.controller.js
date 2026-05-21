@@ -37,8 +37,6 @@ async function getUsers(req,res) {
 }
 
 
-
-
 module.exports={
     createUser,
     getUsers,
